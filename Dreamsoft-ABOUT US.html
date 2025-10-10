@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ABOUT US</title>
+<style>
+     .body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+        .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f9fa;
+    padding: 10px 20px;
+  }
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+  }
+  .navbar li {
+    margin: 0 15px;
+  }
+  .navbar a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+    position: relative;
+    transition: color 0.3s, background-color 0.3s;
+    font-size: 18px;
+  }
+  .navbar a:hover {
+    color: #fff;
+    background-color: #6200ea;
+    border-radius: 5px;
+  }
+  .navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  .navbar .search-icon, .navbar .menu-icon {
+    font-size: 20px;
+    cursor: pointer;
+  }
+  .navbar .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f8f9fa;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+  }
+  .navbar .dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+  }
+  .navbar .dropdown-content a:hover {
+    background-color: #7417c5;
+  }
+  .navbar .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  .bg-elements {
+    position: relative;
+    width: 100%; /* 或者你想要的宽度 */
+    height: 400px; /* 或者你想要的高度 */
+    background-image: url('images/bg-elements.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+  .bg-elements .text {
+    position: absolute;
+    /*加粗*/
+    font-weight: bold;
+    top: 20%; /* 根据需要调整位置 */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(15, 15, 15);
+    font-size: 48px;
+    text-align: center;
+  }
+  .bg-elements .text2 {
+    position: absolute;
+    top: 40%; /* 根据需要调整位置 */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(15, 15, 15);
+    font-size: 24px;
+    text-align: center;
+  }
+
+  
+  
+  .b {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a2e;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+  }
+  .b1 {
+    display: flex;
+    width: 80%;
+    margin: auto;
+  }
+  .b2, .b6 {
+    flex: 1;
+    padding: 20px;
+  }
+  .b6 {
+    background-color: #2a2a40;
+  }
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+  }
+  .contact-form input, .contact-form textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #000; /* 黑色背景 */
+    color: #fff; /* 白色文字 */
+  }
+  .contact-form button {
+    background-color: #6c63ff;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .b5 a {
+    color: #fff;
+    margin-right: 10px;
+    font-size: 24px;
+  }
+  .services ul {
+    list-style: none;
+    padding: 0;
+  }
+  .services ul li {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #4d4d4d;
+    padding-bottom: 10px;
+    
+    }
+    .b3{
+        filter:brightness(0.5);
+    }
+    .input{
+        filter:brightness(3);
+    }
+    .b4 {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h3 {
+            color: #8686f3; /* 淡紫色标题 */
+        }
+        p {
+            margin: 10px 0;
+        } 
+        .spacer {
+        width: 60px;
+    }
+        .logo-container {
+    display: flex;
+    
+    justify-content: flex-start; /* 使图片靠左 */
+  
+  }
+  .logo-container img {
+    width: 600px; /* 设置图片宽度 */
+    height: 600px;
+   
+    top: 200px;
+    right: 20px; 
+    margin-right: 200px; /* 图片和进度条之间的间距 */
+  }
+
+    
+
+  .progress-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: flex-end; /* 使进度条容器靠右 */
+  }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        .li {
+            margin: 0;
+            padding: 0;
+        }
+        
+        main {
+            display: flex;
+            align-items: center;
+            height: 30vh;
+            justify-content: center;
+           
+        }
+        
+        main ul {
+            width: 500px;
+        }
+        
+        main li {
+            list-style: none;
+            color: #d2dae2;
+            font-size: 18px;
+            margin: 48px 0;
+            position: relative;
+        }
+        
+        main li::before,
+        main li::after {
+            content: "";
+            display: block;
+            height: 16px;
+            width: 100%;
+            background-color: #1f4a59;
+            position: absolute;
+            bottom: -28px;
+            border-radius: 6px;
+        }
+        
+        main li::before {
+            box-shadow: 0 0 6px rgba(75, 207, 250, 0.2);
+        }
+        
+        main li::after {
+            background-image: linear-gradient(
+                90deg,
+                #0fbcf9,
+                #34e7e4
+            );
+        }
+        
+        main li::after {
+            animation-duration: 1.2s;
+            animation-fill-mode: forwards;
+            animation-timing-function: ease-in-out;
+        }
+        
+        .windows::after {
+            animation-name: windows;
+        }
+        
+        .ios::after {
+            animation-name: ios;
+        }
+        
+        .android::after {
+            animation-name: android;
+        }
+        
+        @keyframes windows {
+            from {
+                width: 0;
+            }
+            to {
+                width: 90%;
+            }
+        }
+        
+        @keyframes ios {
+            from {
+                width: 0;
+            }
+            to {
+                width: 80%;
+            }
+        }
+        
+        @keyframes android {
+            from {
+                width: 0;
+            }
+            to {
+                width: 70%;
+            }
+        }
+/* Style for the tab container */
+.tab-container {
+    display: flex;
+    flex-direction: column; /* 使容器垂直排列 */
+    align-items: center; /* 水平和垂直居中对齐子元素 */
+    justify-content: center; /* 垂直方向上居中对齐子元素 */
+    overflow: auto; /* 保持溢出隐藏 */
+    height: 100%; /* 或者设置一个固定的高度 */
+}
+.tab-container h1 {
+    text-align: center; /* 居中对齐标题 */
+    margin-bottom: 50px; /* 标题与标签按钮之间的间距 */
+    font-size: 50px;
+    font-weight: bold;
+    color: rgba(217, 220, 220, 0.76);
+  }
+/* Style for the tab list */
+.tab-list {
+    display: flex;
+    flex-direction: row; /* 横向排列 */
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+    list-style: none; /* 移除列表样式 */
+}
+
+/* Style for the tab contents */
+.tab-contents {
+    flex-grow: 1;
+}
+
+
+/* Style for the tab */
+.tab {
+  position: relative;
+    display: none;
+    padding: 6px 12px;
+    border:none;
+    border-top: none;
+    width: 600px; /* 固定宽度 */
+    height: 400px; /* 固定高度 */
+    font-family: Arial, sans-serif; /* 字体族 */
+    font-size: 16px; /* 字体大小 */
+    color: #1a1818; /* 字体颜色 */
+    line-height: 1.5; /* 行高 */
+    text-align: left; /* 文本对齐 */
+    font-weight: bold; /* 字体加粗 */
+    border-radius: 5px; /* 添加圆角 */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); /* 添加阴影 */
+    transition: all 0.3s ease; /* 平滑过渡效果 */
+}
+
+/* Style for the active tab */
+.tab.active {
+    display: block;
+}
+
+/* Style for the tab links */
+button.tablinks {
+    background-color:white;
+    color:#4d4d4d; /* 鼠标悬停前的字体颜色 */
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 10px 16px;
+    font-size: 17px;
+}
+   
+    
+    
+
+/* Style for the tab links on hover */
+button.tablinks:hover {
+    background-color: #f3f3f8;
+    color: #6c5ce7; /* 鼠标悬停时的字体颜色 */
+}
+
+/* Style for the tab links when active (clicked) */
+button.tablinks:active {
+    color: #6c5ce7; /* 点击时的字体颜色 */
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 20px;
+    background-color: #f8f8f8;
+  }
+  .hero-text {
+    max-width: 600px;
+  }
+  .hero-text h1 {
+    color: #6c5ce7;
+  }
+  .hero-text ul {
+    list-style: none;
+    padding: 0;
+  }
+  .hero-text ul li {
+    display: inline-block;
+    margin-right: 10px;
+  }
+  .hero-text ul li::before {
+    content: "•";
+    color: #6c5ce7;
+    margin-right: 5px;
+  }
+  .hero-text button {
+    background-color: #6c5ce7;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+  }
+  .hero-text button:hover {
+    background-color: #5a4cc6;
+  }
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+   
+    .circular-container {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 50px;
+    }
+    .circular-container .progress {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      color: #0a0909;
+      background: linear-gradient(to right, #444 50%, var(--clr) 0);
+    }
+    .circular-container .progress h3 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 24px;
+      z-index: 1;
+      font-weight: bold;
+    }
+    .circular-container .progress h4 {
+      position: absolute;
+      white-space: nowrap; 
+      bottom: -50px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+      font-weight: bold;
+      color: var(--clr);
+      
+    }
+   
+    .circular-container .progress::after {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border-radius: 50%;
+      background: #f7f6f6;
+    }
+    .circular-container .progress::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: conic-gradient(var(--clr) calc(var(--i) * 1%), rgb(176, 175, 175) 0);
+      transform: rotate(calc(var(--i) * 1deg));
+      transform-origin: center;
+    }
+    .circular-container .progress.less::before {
+      background: conic-gradient(rgb(20, 19, 19) calc(var(--i) * 1%), var(--clr) 0);
+    }
+    .image-row {
+    display: flex; /* 使用Flexbox布局 */
+    justify-content: center; /* 水平居中对齐子元素 */
+    align-items: center; /* 垂直居中对齐子元素 */
+    flex-wrap: nowrap; /* 防止子元素换行 */
+    padding: 20px; /* 容器内边距 */
+    overflow-x: auto; /* 如果内容超出视口宽度，允许横向滚动 */
+    width: 100%; /* 确保容器宽度 */
+    box-sizing: border-box; /* 包括内边距和边框在内计算宽度 */
+  }
+
+  .image-container {
+    position: relative;
+    overflow: hidden;
+    width: calc(25% - 40px); /* 每个图片容器的宽度，减去两边的间距，这里是四张图所以25% */
+    margin: 0 20px; /* 图片之间的外边距，增大间距确保不重叠 */
+    box-sizing: border-box; /* 包括内边距和边框在内计算宽度 */
+  }
+
+  .image-container img {
+    width: 100%;
+    display: block;
+    transition: opacity 0.3s ease;
+  }
+
+  .image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* 灰色阴影 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 5;
+  }
+
+  .image-container:hover .image-overlay {
+    opacity: 1;
+  }
+
+  .image-container .svg-icon {
+    width: 30px; /* 控制SVG图标的大小 */
+    height: 30px;
+    fill: white; /* SVG图标的颜色 */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .image-container:hover .svg-icon {
+    opacity: 1;
+  }
+
+  /* 响应式设计，确保在小屏幕上图片也能正确显示 */
+  @media (max-width: 1200px) {
+    .image-container {
+      width: calc(50% - 40px); /* 每行两张图片 */
+    }
+  }
+
+  @media (max-width: 600px) {
+    .image-container {
+      width: calc(100% - 40px); /* 每行一张图片 */
+    }
+  }
+  .line-container {
+    display: flex;
+    align-items: center;
+    width: 100%; /* 占满整个HTML界面的宽度 */
+    height: 4px; /* 灰色线的厚度 */
+    background-color: #ccc; /* 灰色线的颜色 */
+    margin: 20px 0; /* 上下外边距 */
+    position: relative; /* 允许子元素使用绝对定位 */
+   margin-bottom: 100px; /* 可以根据需要调整这个值 */
+
+}
+
+.dot-container {
+    display: flex;
+    justify-content: space-between; /* 圆点之间的间距均匀分布 */
+    margin-left: 100px; /* 从灰色线开头位置100px的地方开始 */
+    width: calc(100% - 200px); /* 确保容器加上margin后不超出灰色线的范围，考虑到四个dot的宽度和间距 */
+    height: 100%; /* 与灰色线高度一致，用于对齐 */
+    position: absolute; /* 使用绝对定位，以便相对于灰色线定位 */
+    top: 0; /* 顶部对齐 */
+    pointer-events: none; /* 确保dot-container不会干扰到下方的文字点击事件 */
+}
+
+.dot {
+    width: 10px; /* 圆点的宽度 */
+    height: 10px; /* 圆点的高度 */
+    background-color: #007bff; /* 圆点的颜色 */
+    border-radius: 50%; /* 圆点的圆形效果 */
+}
+
+.text-container {
+    position: relative; /* 用于定位文字相对于灰色线 */
+    top: 50px; /* 根据需要调整，以确保文字位于dot的正下方 */
+    display: flex;
+    justify-content: space-between; /* 文字之间的间距与dot保持一致（如果需要） */
+    width: 100%; /* 或者根据需要调整宽度 */
+    margin-left: 100px; /* 与dot-container的margin-left保持一致，以确保对齐 */
+    padding: 0 10px; /* 可选：为文字添加一些内边距以避免与容器边缘过近 */
+    box-sizing: border-box; /* 确保内边距不会影响宽度计算 */
+}
+
+.text {
+    /* 这里可以添加文字的样式，如字体大小、颜色等 */
+    font-size: 30px;
+    font-weight: bold;
+    color: #785de2; /* 或者其他你需要的颜色 */
+}
+.text-p{
+    font-size: 30px;
+    text-align: center; /* 使整个文本块居中对齐 */
+    color: #030303; /* 或者其他你需要的颜色 */
+}
+.text-h{
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center; /* 使整个文本块居中对齐 */
+    color: #030303; /* 或者其他你需要的颜色 */
+}
+.box{
+    height: 100vh;
+    /* 弹性布局 居中显示 */
+    
+    justify-content: center;
+    align-items: center;
+    background-color: #efefef;
+}
+.container{
+    width: 100vw;
+    bottom: 0; /* 设置底部定位，使其位于底部 */
+    left: 150px;
+    max-width: 80%;
+    height: 500px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 25px;
+    box-shadow: 0 10px 50px rgba(0,0,0,0.3);
+    position: relative;
+}
+.card {
+    /* 弹性布局改为正常的块级布局 */
+    display: block;
+    position: relative;
+    /* 溢出隐藏 */
+    overflow: hidden;
+    width: 100%;
+    height: 350px;
+    padding-left: 30px;
+    /* 绝对定位 */
+    position: absolute;
+    /* 旋转和透明度变化 */
+    transform-origin: center; 
+    transform: rotateY(-90deg);
+    opacity: 0;
+    transition: transform 0.6s, opacity 0.6s;
+}
+
+.card .img {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px; /* 保持宽度 */
+    height: 100px; /* 保持高度 */
+    border-radius: 50%; /* 修改为50%以创建圆形 */
+    overflow: hidden;
+    box-shadow: 0 10px 50px rgba(0,0,0,0.2);
+}
+
+.card .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 保持图片覆盖整个容器 */
+    opacity: 0;
+    transition: 0.6s;
+    border-radius: 50%; /* 也给图片添加50%的圆角 */
+}
+.card .text1 {
+    text-align: center;
+    margin: auto; /* 水平居中 */
+    width: 1000px; 
+    color:black;
+    font-size: large;
+}
+.card .text2 {
+    text-align: center;
+    color:rgb(83, 65, 183);
+    font-size: large;
+    
+}
+.card .text3 {
+    text-align: center;
+    color:black;
+    font-size: xx-large;
+    font-weight: bold;
+}
+.card .text4 {
+    text-align:left;
+    color:rgb(83, 65, 183);
+    font-size:50px;
+    font-weight: bold;
+}
+.text5 {
+    text-align:end;
+    color:rgb(83, 65, 183);
+    font-size:50px;
+    font-weight: bold;
+}
+
+.card a {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 13px 20px;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    box-shadow: 0 10px 50px rgba(0,0,0,0.2);
+}
+
+/* 通过单选框的checked来显示指定图片和文本内容 */
+/* 通过单选框的checked来显示指定图片 */
+/* ~是兄弟选择器 */
+#slide_1:checked ~ .card-1 img,
+#slide_2:checked ~ .card-2 img,
+#slide_3:checked ~ .card-3 img{
+    /* 图片显示 */
+    opacity: 1;
+    /* 过渡延迟 */
+    transition-delay: 0.2s;
+}
+.card .content{
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    padding: 0 30px 0 35px;
+    opacity: 0;
+    transition: 0.6s;
+
+}
+/* 通过单选框的checked来显示指定文本内容 */
+#slide_1:checked ~ .card-1 .content,
+#slide_2:checked ~ .card-2 .content,
+#slide_3:checked ~ .card-3 .content{
+    opacity: 1;
+    z-index: 9;
+    left: 0;
+    transition-delay: 0.3s;
+}
+.card .title,
+.card .text {
+    text-align: center;
+}
+
+.card a {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 13px 20px;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    box-shadow: 0 10px 50px rgba(0,0,0,0.2);
+}
+
+/* 指示器 */
+.slider{
+    position: absolute;
+    bottom: 25px;
+    left: 55%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+.slider .slide{
+    width: 50px;
+    height: 10px;
+    background-color: #dfdfdf;
+    display: inline-flex;
+    margin: 0 3px;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+/* 指示器的黑色进度条 */
+.slider .slide::before{
+    content: "";
+    width: 0%;
+    height: 100%;
+    background-color: #000;
+    border-radius: 5px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.6s;
+}
+@keyframes flipIn {
+    from {
+        transform: rotateY(-90deg);
+        opacity: 0;
+    }
+    to {
+        transform: rotateY(0deg);
+        opacity: 1;
+    }
+}
+
+/* 通过单选框的checked来触发翻页动画 */
+#slide_1:checked ~ .card-1 {
+    animation: flipIn 0.6s ease forwards;
+}
+#slide_2:checked ~ .card-2 {
+    animation: flipIn 0.6s ease 0.2s forwards; /* 延迟0.2s开始 */
+}
+#slide_3:checked ~ .card-3 {
+    animation: flipIn 0.6s ease 0.4s forwards; /* 延迟0.4s开始 */
+}
+/* 通过单选框的checked来显示指定指示器的黑色进度条 */
+.bg-counter-2{
+  position: relative;
+    width: 100%; /* 或者你想要的宽度 */
+    height: 400px; /* 或者你想要的高度 */
+    background-image: url('images/bg-counter-2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-counter-2-container {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 20px;
+  }
+  .bg-counter-2-item {
+    display: flex; /* 使 .stat-item 也成为 flex 容器 */
+  flex-direction: column; /* 指定主轴为垂直方向 */
+  align-items: center; /* 垂直居中对齐项目 */
+  text-align: center; /* 水平居中文本 */
+  }
+  .bg-counter-2-number {
+    font-size: 6em;
+    color: black;
+  }
+  .bg-counter-2-label {
+    font-size: 2em;
+    color: black;
+  }
+  h2 {
+    text-align: center;
+    margin: 20px 0;
+  }
+  .image2-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center; /* 水平居中 */
+        align-items: center; /* 垂直居中 */
+        margin-left: 200px; /* 距离左边100px */
+        width: 1500px;
+        height:400px;
+        
+    }
+    .image-wrapper {
+        width: calc(25% - 20px); /* 每行四张图片，考虑间距 */
+        margin-bottom: 20px; /* 图片下方的间距 */
+        justify-content: center;
+        
+        
+    }
+    .image-wrapper img {
+        width: 100%;
+        display: block;
+        transition: filter 0.3s ease; /* 平滑过渡效果 */
+        
+    }
+    .image-wrapper img:hover {
+        border: 2px solid white; /* 添加边框，这里设置为2px的黑色实线 */
+        box-shadow: inset 0 0 0 2px #fff; /* 内层边框，使用inset模拟 */
+        background: rgba(0, 0, 0, 0.5); /* 灰色阴影 */
+    }
+    .text-m{
+    font-size:5em;
+    color: black;
+    text-align: center;
+    margin: 20px 0;
+    }
+</style>
+</head>
+<body>
+    <nav class="navbar">
+        <img src="images/logo.png" alt="Logo" class="logo">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about us">About Us</a></li>
+          <li class="dropdown">
+            <a href="#gallery">Gallery</a>
+            <div class="dropdown-content">
+                <a href="#link1">Full width Gallery</a>
+                <a href="#link2">Grid Gallery</a>
+                <a href="#link3">Full Width Masonry</a>
+                <a href="#link4">Gallery</a>
+                <a href="#link5">Masonry Gallery</a>
+              </div> 
+        </li>
+          <li class="active"><a href="#pricing">Pricing</a></li>
+          <li class="dropdown">
+            <a href="#blog">Blog</a>
+            <div class="dropdown-content">
+                <a href="#link1">Classic Blog</a>
+                <a href="#link2">Grid Blog</a>
+                <a href="#link3">Grid Blog2</a>
+                <a href="#link4">Grid Blog3</a>
+                <a href="#link5">Blog Post</a>
+              </div> 
+        </li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#pages">Pages</a></li>
+        </ul>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+          </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-share" viewBox="0 0 16 16">
+          <path d="M13.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.499 2.499 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5zm-8.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm11 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/>
+        </svg>
+      </nav>
+    
+      <div class="bg-elements">
+        <div class="text">ABOUT US</div>
+        <div class="text2">HOME   /   ABOUT US</div>
+      </div>
+
+<!-- Tab container -->
+<div class="progress-container">
+    <div class="logo-container">
+    <img src="images/about-1-519x564.jpg" alt="about-1-519x564.jpg">
+    
+<div class="tab-container">
+  <h1>WHY CHOOSE US?</h1>
+    <!-- Tab list -->
+    <div class="tab-list">
+        <!-- Tab links -->
+       
+        <button class="tablinks tab-link" onclick="openTab(event, 'horizontal-tab1')">EXPERIENCE</button>
+        <button class="tablinks tab-link" onclick="openTab(event, 'horizontal-tab2')">SKILLS</button>
+        <button class="tablinks tab-link" onclick="openTab(event, 'horizontal-tab3')">MASSION</button>
+    </div>
+    <!-- Tab contents -->
+    
+    <div id="horizontal-tab1" class="tab">Curabitur non nulla sit amet nisl tempus convallis quis ac lectus.Cras
+        ultricies ligula sed magna dictum porta.Nulla quis Iorem ut libero
+        malesuada feugiat.Nulla portitor accumsan tincidunt.Cras ultricies
+        ligula sed magna dictum porta.
+        <main>
+            <ul>
+                <li class="windows">WINDOWS APPLICATIONS</li>
+                <li class="ios">IOS/MACOS APPS</li>
+                <li class="android">ANDROID APPLICATIONS</li>
+            </ul>
+          </main>
+        </div>
+    <div id="horizontal-tab2" class="tab">
+      Cras ultricies ligula sed magna dictum porta.Donec ruturm congue leoeget malesuada.Curabitur non nulla sit amet bisl tempus convallis quisac lectus.Curabitur aliquet quam id dui posuere blandit.Curabitur nonnulla sit amet nisl tempus convallis quis ac lectus.
+    <div class="circular-container">
+      <div class="progress" data-target="87" style="--i:0; --clr: #6d50f0;">
+        <h3>0<span>%</span></h3>
+        <h4>APP DEVELOPMENT</h4>
+      </div>
+      <div class="progress" data-target="74" style="--i:0; --clr:#6d50f0;">
+        <h3>0<span>%</span></h3>
+        <h4>QA & TESTING</h4>
+      </div>
+      <!-- 低于50%的进度条添加less类 -->
+      <div class="progress" data-target="99" style="--i:0; --clr:#6d50f0;">
+        <h3>0<span>%</span></h3>
+        <h4>CUSTOMER SUPPORT</h4>
+      </div>
+    </div>
+    </div>
+    <div id="horizontal-tab3" class="tab">
+      <div class="hero-text">
+      <p>Cras ultricies ligula sed magna dictum porta. Donec rutrum congue leo eget malesuada. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus.</p>
+    <ul>
+      <li>iOS/MacOS Apps</li>
+      <li>Applications</li>
+      <li>QA & Testing</li>
+      <li>UX and Design</li>
+      <li>Android Applications</li>
+      <li>Database Management</li>
+    </ul>
+    <button>GET IN TOUCH</button>
+    <button>DOWNLOAD PRESENTATION</button>
+      </div>
+    </div>
+</div>
+    </div>
+</div>
+<div class="text-h">HISTORY TIMELINE</div>
+  
+  <div class="image-row">
+    <div class="image-container">
+      <img src="images/timeline-2-420x308.jpg" alt="Image 1">
+      <div class="image-overlay">
+        <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+          <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+        </svg>
+      </div>
+      <div class="text-p">Mobile Application Development</div>
+      </div>
+    <div class="image-container">
+      <img src="images/timeline-3-420x308.jpg" alt="Image 2">
+      <div class="image-overlay">
+        <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+          <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+        </svg>
+      </div>
+      <div class="text-p">Providing Extensive Online Support</div>
+    </div>
+    <div class="image-container">
+      <img src="images/timeline-4-420x308.jpg" alt="Image 3">
+      <div class="image-overlay">
+        <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+          <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+        </svg>
+      </div>
+      <div class="text-p">Introducing New CRM To Our Customers</div>
+    </div>
+    <div class="image-container">
+      <img src="images/timeline-5-420x308.jpg" alt="Image 4">
+      <div class="image-overlay">
+        <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+          <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+        </svg>
+      </div>
+      <div class="text-p">Partner With Freelance Developers</div>
+    </div>
+  </div>
+  <div class="line-container">
+    <div class="dot-container">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+    </div>
+    <div class="text-container">
+        <div class="text">2013</div>
+        <div class="text">2015</div>
+        <div class="text">2016</div>
+        <div class="text">2017</div>
+    </div>
+</div>
+<div class="box">
+<div class="container">
+  <input type="radio" name="select" id="slide_1" checked hidden>
+  <input type="radio" name="select" id="slide_2" hidden>
+  <input type="radio" name="select" id="slide_3" hidden>
+
+  <div class="slider">
+      <label for="slide_1" class="slide slide-1"></label>
+      <label for="slide_2" class="slide slide-2"></label>
+      <label for="slide_3" class="slide slide-3"></label>
+  </div>
+
+  <div class="card card-1">
+      <div class="img">
+          <img src="images/user-18-100x100.jpg" alt="user-18-100x100.jpg">
+      </div>
+      <div class="content">
+          <div class="text4">"</div>
+          <div class="text1">Praesent saplen massa,convallis a pellentesque nec,egestas nin nisi.Cra ultricies ligula sed magna dictum porta.Cra ultricies ligula sed magna dictum porta.Sed porttitor lectus nibh.Donec rutrum congue leo eget malesuada.</div>
+          <div class="text5">"</div>
+          <div class="text3">Ann McMillan</div>
+          <div class="text2">Regular Client</div>
+          
+      </div>
+  </div>
+  <div class="card card-2">
+      <div class="img">
+          <img src="images/user-16-100x100.jpg" alt="user-16-100x100.jpg">
+      </div>
+      <div class="content">
+          <div class="text4">"</div>
+          <div class="text1">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</div>
+          <div class="text5">"</div>
+          <div class="text3">Catherine Williams</div>
+          <div class="text2">Regular Client</div>
+
+      </div>
+  </div>
+  
+  <div class="card card-3">
+      <div class="img">
+          <img src="images/user-17-100x100.jpg" alt="">
+      </div>
+      <div class="content">
+          <div class="text4">"</div>
+          <div class="text1">Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Sed porttitor lectus nibh. Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus.</div>
+          <div class="text5">"</div>
+          <div class="text3">John Smith</div>
+          <div class="text2">Regular Client</div>
+
+      </div>
+  </div>
+</div>
+<div class="bg-counter-2">
+  <div class="bg-counter-2-container">
+    <div class="bg-counter-2-item">
+      <div class="bg-counter-2-number" id="number 1">12</div>
+      <div class="bg-counter-2-label">Awards Won</div>
+    </div>
+    <div class="bg-counter-2-item">
+      <div class="bg-counter-2-number" id="number 2">194</div>
+      <div class="bg-counter-2-label">Apps Developed</div>
+    </div>
+    <div class="bg-counter-2-item">
+      <div class="bg-counter-2-number" id="number 3">2k</div>
+      <div class="bg-counter-2-label">Satisfied Customers</div>
+    </div>
+    <div class="bg-counter-2-item">
+      <div class="bg-counter-2-number" id="number 4">25</div>
+      <div class="bg-counter-2-label">Team Members</div>
+    </div>
+  </div>
+</div>
+<div class="text-m">Our Clients</div>
+<div class="image2-container">
+  <div class="image-wrapper"><img src="images\clients-1-270x145.png" alt="Image"></div>
+  <div class="image-wrapper"><img src="images\clients-2-270x145.png" alt="Image"></div>
+  <div class="image-wrapper"><img src="images\clients-3-270x145.png" alt="Image"></div>
+  <div class="image-wrapper"><img src="images\clients-4-270x145.png" alt="Image"></div>
+  <div class="image-wrapper"><img src="images\clients-5-270x145.png" alt="Image"></div>
+  <div class="image-wrapper"><img src="images\clients-6-270x145.png" alt="Image"></div>
+  <div class="image-wrapper"><img src="images\clients-7-270x145.png" alt="Image"></div>
+  <div class="image-wrapper"><img src="images\clients-8-270x145.png" alt="Image"></div>
+ 
+</div>
+<div class="b">
+  <div class="b1"> <!-- 更正了divhbg为div -->
+      <div class="b2">
+          <img src="images/logo-inverse-191x52.png">
+          <p class="b3">Our company has been developing high-quality and reliable software for corporate needs since 2008. We are renowned professionals of software development.</p>
+          <div class="b4">
+              <h3>ADDRESS</h3>
+              <p>4730 Crystal Springs Dr, Los Angeles, CA 90027</p>
+              <h3>PHONES</h3>
+              <p>+1 323-913-4688,</p>
+              <p>+1 323-888-4554</p>
+              <h3>E-MAILS</h3>
+              <p>info@demolink.org, mail@demolink.org</p>
+          </div>
+          <div class="b5">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-google-plus-g"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+      </div>
+      <div id="floating-content" class="b6"> <!-- 添加了一个ID -->
+          <h2 class="low-brightness">Questions? <br>Contact Us</h2>
+          <form class="contact-form">
+              <input type="text" class="input" placeholder="Name">
+              <input type="email" class="input" placeholder="E-mail">
+              <textarea placeholder="Message" class="input"></textarea>
+              <button type="submit">SEND MESSAGE</button>
+          </form>
+      </div>
+      <div class="spacer"></div>
+      <div class="services"> <!-- 更正了div1为div -->
+          <h2 class="low-brightness">What We Offer</h2>
+          <ul>
+              <li>DB <br>Management</li>
+              <li>IOS/MacOS</li>
+              <li>Android Apps</li>
+              <li>Windows Apps</li>
+              <li>UX & UI</li>
+          </ul>
+      </div>
+  </div>
+</div>
+<script>
+// JavaScript function to open the tab
+function openTab(evt, tabName) {
+    // Declare all variables
+    var i, tabcontent, tablinks;
+
+    // Get all elements with class="tab" and hide them
+    tabcontent = document.getElementsByClassName("tab");
+    for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none";
+    }
+
+    // Get all elements with class="tablinks" and remove the class "active"
+    tablinks = document.getElementsByClassName("tablinks");
+    for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].className = tablinks[i].className.replace(" active", "");
+    }
+
+    // Show the current tab, and add an "active" class to the button that opened the tab
+    document.getElementById(tabName).style.display = "block";
+    evt.currentTarget.className += " active";
+}
+
+// JavaScript function to open the tab
+function openTab(evt, tabName) {
+    // Declare all variables
+    var i, tabcontent, tablinks;
+
+    // Get all elements with class="tab" and hide them
+    tabcontent = document.getElementsByClassName("tab");
+    for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none";
+    }
+
+    // Get all elements with class="tablinks" and remove the class "active"
+    tablinks = document.getElementsByClassName("tablinks");
+    for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].className = tablinks[i].className.replace(" active", "");
+    }
+
+    // Show the current tab, and add an "active" class to the button that opened the tab
+    document.getElementById(tabName).style.display = "block";
+    evt.currentTarget.className += " active";
+
+    // Restart progress animations when the tab is opened
+    restartProgress(tabName);
+}
+
+// Function to restart progress animations
+function restartProgress(tabName) {
+    const progresses = document.querySelectorAll('.progress');
+    progresses.forEach(progress => {
+        let i = 0;
+        const target = parseInt(progress.getAttribute('data-target'));
+        const interval = setInterval(() => {
+            i++;
+            progress.style.setProperty('--i', i);
+            progress.querySelector('h3').textContent = `${i}%`;
+            if (i >= target) {
+                clearInterval(interval);
+            }
+        }, 20);
+    });
+}
+
+// Initialize progress animations on page load
+document.addEventListener('DOMContentLoaded', () => {
+    restartProgress('horizontal-tab1');
+});
+// Function to format numbers
+function formatNumber(num) {
+    if (num >= 1000) {
+      return (num / 1000) + 'K';
+    }
+    return num;
+  }
+
+  // Function to update the number
+  function updateNumber(elementId, target, duration) {
+    let start = performance.now();
+    const frame = (timestamp) => {
+      const progress = timestamp - start;
+      const increment = progress / duration;
+      const current = Math.floor(increment * (target - 0) + 0);
+      document.getElementById(elementId).textContent = formatNumber(current);
+      if (current < target) {
+        requestAnimationFrame(frame);
+      } else {
+        document.getElementById(elementId).textContent = formatNumber(target); // Ensure it shows the final value
+      }
+    };
+    requestAnimationFrame(frame);
+  }
+
+ // Function to format numbers
+ function formatNumber(num) {
+    if (num >= 1000) {
+      return (num / 1000) + 'K';
+    }
+    return num;
+  }
+
+  // Function to update the number
+  function updateNumber(elementId, target, duration) {
+    let start = performance.now();
+    const frame = (timestamp) => {
+      const progress = timestamp - start;
+      const increment = progress / duration;
+      const current = Math.floor(increment * (target - 0) + 0);
+      document.getElementById(elementId).textContent = formatNumber(current);
+      if (current < target) {
+        requestAnimationFrame(frame);
+      } else {
+        document.getElementById(elementId).textContent = formatNumber(target); // Ensure it shows the final value
+      }
+    };
+    requestAnimationFrame(frame);
+  }
+
+  // Function to format numbers
+  function formatNumber(num) {
+    if (num >= 1000) {
+      return (num / 1000) + 'K';
+    }
+    return num;
+  }
+
+  // Function to update the number
+  function updateNumber(elementId, target, duration) {
+    let start = performance.now();
+    const frame = (timestamp) => {
+      const progress = timestamp - start;
+      const increment = progress / duration;
+      const current = Math.floor(increment * (target - 0) + 0);
+      document.getElementById(elementId).textContent = formatNumber(current);
+      if (current < target) {
+        requestAnimationFrame(frame);
+      } else {
+        document.getElementById(elementId).textContent = formatNumber(target); // Ensure it shows the final value
+      }
+    };
+    requestAnimationFrame(frame);
+  }
+
+  // Function to observe when an element enters the viewport
+  function observeElement(elementId, target, duration) {
+    const element = document.getElementById(elementId);
+    const options = {
+      root: null, // relative to the viewport
+      rootMargin: '0px',
+      threshold: 0.1 // 10% of the element's area
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          observer.unobserve(element); // Stop observing once in view
+          updateNumber(elementId, target, duration);
+        }
+      });
+    }, options);
+
+    observer.observe(element);
+  }
+
+  // Wait for the DOM to be fully loaded before observing elements
+  document.addEventListener('DOMContentLoaded', function() {
+    observeElement('number 1', 12, 5000); // 调整目标值和持续时间
+  observeElement('number 2', 194, 5000); // 调整目标值和持续时间
+  observeElement('number 3', 2000, 5000); // 已经是2K，不需要增长
+  observeElement('number 4', 25, 5000); // 调整目标值和持续时间
+
+  });
+
+  // Observe each number container
+ 
+</script>
+
+</body>
+</html>
