@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美食探索之旅</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #fff8f0 0%, #ffebe6 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1414235660308-2b77a0c36730?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .intro {
+            text-align: center;
+            padding: 20px;
+            margin-bottom: 40px;
+            font-size: 1.2rem;
+            color: #5a4a42;
+        }
+        
+        .dishes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .dish-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .dish-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .dish-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .dish-info {
+            padding: 20px;
+        }
+        
+        .dish-info h2 {
+            color: #d35400;
+            margin-bottom: 10px;
+            font-size: 1.8rem;
+        }
+        
+        .dish-info p {
+            color: #5a4a42;
+            margin-bottom: 15px;
+        }
+        
+        .dish-info .origin {
+            display: inline-block;
+            background: #f9e7da;
+            color: #d35400;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #7f6a63;
+            font-size: 1.1rem;
+            border-top: 1px solid #f0e0d6;
+            margin-top: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .dishes {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>世界美食探索</h1>
+            <p class="subtitle">品味全球经典美食，感受不同文化的独特风味</p>
+        </header>
+        
+        <div class="intro">
+            <p>美食不仅是味蕾的享受，更是文化的载体。从东方的精致到西方的豪放，每一道菜肴都讲述着独特的故事。让我们一起踏上这场环球美食之旅！</p>
+        </div>
+        
+        <div class="dishes">
+            <!-- 意大利披萨 -->
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="意大利披萨" class="dish-img">
+                <div class="dish-info">
+                    <h2>意大利披萨</h2>
+                    <p>源自那不勒斯的传统美食，薄脆的饼底搭配新鲜番茄、马苏里拉奶酪和罗勒叶，简单却风味十足。</p>
+                    <span class="origin">意大利</span>
+                </div>
+            </div>
+            
+            <!-- 日本寿司 -->
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="日本寿司" class="dish-img">
+                <div class="dish-info">
+                    <h2>日本寿司</h2>
+                    <p>日本料理的代表，新鲜生鱼片搭配醋饭，讲究食材的原汁原味和精致的摆盘艺术。</p>
+                    <span class="origin">日本</span>
+                </div>
+            </div>
+            
+            <!-- 墨西哥塔可 -->
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="墨西哥塔可" class="dish-img">
+                <div class="dish-info">
+                    <h2>墨西哥塔可</h2>
+                    <p>玉米饼包裹着各种馅料，搭配新鲜蔬菜、奶酪和特制酱料，口感丰富，充满活力。</p>
+                    <span class="origin">墨西哥</span>
+                </div>
+            </div>
+            
+            <!-- 法国可丽饼 - 修正后的链接 -->
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="法国可丽饼" class="dish-img">
+                <div class="dish-info">
+                    <h2>法国可丽饼</h2>
+                    <p>薄如蝉翼的煎饼，可甜可咸。甜味搭配水果、巧克力或奶油，咸味则加入火腿、奶酪和鸡蛋。</p>
+                    <span class="origin">法国</span>
+                </div>
+            </div>
+            
+            
+        
+        <footer>
+            <p>© 2023 美食探索之旅 | 所有图片均来自Unsplash免费图库</p>
+            <p>开启您的味蕾冒险，发现世界美食的无限可能！</p>
+        </footer>
+    </div>
+</body>
+</html>
